@@ -1,0 +1,106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NOLA NYE 2026 Family Trip//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NOLA NYE 2026-2027 Family Trip
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:nola2026-drive-out@familytrip
+DTSTART;TZID=America/Chicago:20261230T053000
+DTEND;TZID=America/Chicago:20261230T133000
+SUMMARY:Drive to New Orleans (5:30 AM Sharp)
+LOCATION:2433 Manhattan Boulevard, Harvey, LA 70058
+DESCRIPTION:Route: I-20 E -> I-49 S -> I-10 E (~505 mi, 7.5-8 hrs). Keep gas above 1/4 tank on rural stretches and watch for deer before sunrise.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:5:30 AM departure! Load the car for New Orleans!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nola2026-hotel-checkin@familytrip
+DTSTART;TZID=America/Chicago:20261230T160000
+DTEND;TZID=America/Chicago:20261230T170000
+SUMMARY:Hotel Check-In: Holiday Inn Express Harvey-Marrero
+LOCATION:2433 Manhattan Boulevard, Harvey, LA 70058
+DESCRIPTION:Phone: 504-366-5055. Bring physical photo ID + credit card for $100 refundable deposit. Call if arriving after 9 PM.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Hotel check-in at 4:00 PM (bring ID + credit card)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nola2026-french-quarter@familytrip
+DTSTART;TZID=America/Chicago:20261230T190000
+DTEND;TZID=America/Chicago:20261230T223000
+SUMMARY:French Quarter, Jackson Square & Cafe Du Monde
+LOCATION:800 Decatur St, New Orleans, LA 70116
+DESCRIPTION:Cafe Du Monde (open until 11 PM) is STRICTLY CASH ONLY! Bring $40-$50 cash + small bills for street musicians.
+END:VEVENT
+BEGIN:VEVENT
+UID:nola2026-airboat@familytrip
+DTSTART;TZID=America/Chicago:20261231T093000
+DTEND;TZID=America/Chicago:20261231T114500
+SUMMARY:Airboat Adventures Swamp Tour (Meet 9:30 AM / Boat 9:45 AM)
+LOCATION:5145 Fleming Road, Lafitte, LA 70067
+DESCRIPTION:Phone: 504-689-2005. Leave hotel by 8:45 AM (~30 min drive). Download tickets / Apple Wallet offline. Dress warm for wind chill!
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Leave hotel by 8:45 AM for Airboat Adventures!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nola2026-motorsports@familytrip
+DTSTART;TZID=America/Chicago:20261231T133000
+DTEND;TZID=America/Chicago:20261231T153000
+SUMMARY:NOLA Motorsports Park - $20 Thursday Go-Karting
+LOCATION:11075 Nicolle Blvd, Avondale, LA 70094
+DESCRIPTION:Walk-in Arrive & Drive ($20/person + tax, helmets included) + optional $20 mini-golf. Phone: 504-502-1208 (call Thu AM to verify NYE hours). NO CROCS! Lace-up closed-toe sneakers required. Parent/guardian 21+ must sign minor waivers on-site.
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:Swap into lace-up sneakers (no Crocs) for NOLA Motorsports!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nola2026-nye-fireworks@familytrip
+DTSTART;TZID=America/Chicago:20261231T200000
+DTEND;TZID=America/Chicago:20270101T003000
+SUMMARY:New Orleans Eve Concert & Midnight Fireworks
+LOCATION:200 Morgan St, New Orleans, LA 70114
+DESCRIPTION:FREE Midnight Fireworks over the Mississippi River! Option A: Woldenberg Park downtown (1 Canal St, 9 PM concert, strict small-bag/no-cooler security). Option B: Algiers Point Levee (200 Morgan St, 10-15 min from hotel, zero downtown traffic). Synced music on WWL.com / 105.3 FM. Temps in 40s F - bundle up!
+BEGIN:VALARM
+TRIGGER:-PT45M
+ACTION:DISPLAY
+DESCRIPTION:Grab heavy jackets, power bank, and blankets for NYE fireworks!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nola2026-checkout@familytrip
+DTSTART;TZID=America/Chicago:20270101T103000
+DTEND;TZID=America/Chicago:20270101T110000
+SUMMARY:Hotel Check-Out & Drive Home
+LOCATION:2433 Manhattan Boulevard, Harvey, LA 70058
+DESCRIPTION:Check out by 11:00 AM ($100 card deposit releases within ~7 days). Free breakfast 8:30-10:00 AM. Sweep room for chargers and IDs.
+END:VEVENT
+END:VCALENDAR
