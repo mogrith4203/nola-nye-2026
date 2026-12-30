@@ -24,15 +24,15 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:nola2026-drive-out@familytrip
-DTSTART;TZID=America/Chicago:20261230T053000
-DTEND;TZID=America/Chicago:20261230T133000
-SUMMARY:Drive to New Orleans (5:30 AM Sharp)
+DTSTART;TZID=America/Chicago:20261230T062500
+DTEND;TZID=America/Chicago:20261230T144500
+SUMMARY:Drive to New Orleans (6:25 AM)
 LOCATION:2433 Manhattan Boulevard, Harvey, LA 70058
-DESCRIPTION:Route: I-20 E -> I-49 S -> I-10 E (~505 mi, 7.5-8 hrs). Keep gas above 1/4 tank on rural stretches and watch for deer before sunrise.
+DESCRIPTION:Route: I-20 E -> I-49 S -> I-10 E (~505 mi, 7.5-8 hrs). Plan on West Bank lunch around 2:45 PM. Keep gas above 1/4 tank on rural stretches and watch for deer before sunrise.
 BEGIN:VALARM
 TRIGGER:-PT30M
 ACTION:DISPLAY
-DESCRIPTION:5:30 AM departure! Load the car for New Orleans!
+DESCRIPTION:6:25 AM departure! Load the car for New Orleans!
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
